@@ -1,4 +1,4 @@
-<h2>Hey 👋, I'm Sal Anvarov!</h2>
+<h2>Hey 👋, I'm Sal!</h2>
 <img align='right' src="https://www.sal-anvarov.com/assets/logo/logo-lg.png" width="230">
 <p><em>Full Stack Software Engineer
 </a>
