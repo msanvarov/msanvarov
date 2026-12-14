@@ -6,18 +6,6 @@ I'm a full stack engineer in Toronto and the founder of **[DBS Labs](https://dbs
 
 **[Book a 30-min call](https://calendly.com/msalanvarov/30min)** · [dbs-labs.ai](https://dbs-labs.ai) · [sal-anvarov.com](https://www.sal-anvarov.com) · [LinkedIn](https://www.linkedin.com/in/sal-anvarov/) · [hello@dbs-labs.ai](mailto:hello@dbs-labs.ai)
 
-### 🚀 What we ship at DBS Labs
-
-| Project | What we built | Result |
-| --- | --- | --- |
-| [Co-operators](https://dbs-labs.ai/case-studies/cooperators) | Policyholder portal for a Canadian insurance co-op | ~28% fewer inbound calls |
-| [FutureVault](https://dbs-labs.ai/case-studies/futurevault) | "Ask your vault" AI layer for wealth advisors, with cited answers | 3.2× faster document lookup |
-| [Payments app](https://dbs-labs.ai/case-studies/payment-application) | Peer-to-peer payments on iOS and Android | Shipped in 6 weeks |
-
-[See all the case studies →](https://dbs-labs.ai/case-studies)
-
-**Want to work together?** We take on [AI product engineering, platform work and fixed-price four-week sprints](https://dbs-labs.ai/offerings). You get senior engineers working in your repo, and your team owns the code when we leave.
-
 ### 🛠️ Open source
 
 **Backend boilerplates**
