@@ -1,4 +1,4 @@
-<a href="https://dbs-labs.ai"><img src="https://dbs-labs.ai/og/default.png" alt="DBS Labs: Frontier software, shipped." width="100%"></a>
+<a href="https://www.sal-anvarov.com"><img src="sal-anvarov.png" alt="Sal Anvarov, designer and full stack developer in Toronto: sal-anvarov.com" width="100%"></a>
 
 ## Hey 👋, I'm Sal!
 
