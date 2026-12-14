@@ -2,7 +2,7 @@
 
 ## Hey 👋, I'm Sal!
 
-I'm a full stack engineer in Toronto and the founder of **[DBS Labs](https://dbs-labs.ai)**, a senior software studio that builds AI-native products, agentic systems and internal platforms. I also co-founded [Cleanlist.ai](https://cleanlist.ai).
+I'm a full stack engineer in Toronto and the founder of **[DBS Labs](https://dbs-labs.ai)**, a senior software studio that builds AI-native products, agentic systems and internal platforms. I also co-founded [CluGTM](https://clugtm.com).
 
 **[Book a 30-min call](https://calendly.com/msalanvarov/30min)** · [dbs-labs.ai](https://dbs-labs.ai) · [sal-anvarov.com](https://www.sal-anvarov.com) · [LinkedIn](https://www.linkedin.com/in/sal-anvarov/) · [hello@dbs-labs.ai](mailto:hello@dbs-labs.ai)
 
